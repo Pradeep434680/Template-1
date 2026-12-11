@@ -1,0 +1,5 @@
+customers/
+originals/
+artifacts/
+.env*
+!.env.example
