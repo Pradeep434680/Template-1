@@ -92,7 +92,7 @@ export function Experience({ children, cover, initials, names, subtitle, date, l
               <div className="ornament" aria-hidden><Flower2 size={19} strokeWidth={1.15} /></div>
               <p className="opening-date tabular-nums">{date}</p>
               <button type="button" className="button button-primary" onClick={() => open(hasMusic)}>
-                Open Our Memories <ArrowDownRight size={17} />
+                Watch Your Memories <ArrowDownRight size={17} />
               </button>
               <div className="entry-options">
                 {hasMusic && <button type="button" className="quiet-button" onClick={() => open(false)}>Open without music</button>}
